@@ -46,3 +46,15 @@ venv/
 # Build artifacts
 *.d.ts.map
 *.js.map
+
+# Go binaries
+**/build/*.exe
+
+# Turbo cache
+.turbo/
+
+# Windows PDB
+*.pdb
+
+# Rust dep files
+*.d
