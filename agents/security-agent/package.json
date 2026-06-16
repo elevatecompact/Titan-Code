@@ -1,0 +1,23 @@
+﻿{
+  "name": "@titan/agent-security",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Security agent for Titan Code — vulnerability analysis, threat modeling, compliance",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@titan/ai-agents": "workspace:*",
+    "@titan/ai-router": "workspace:*",
+    "@titan/shared-types": "workspace:*",
+    "@titan/event-contracts": "workspace:*",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
