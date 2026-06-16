@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "paths": {
+      "@titan/types": ["packages/shared-types/src"],
+      "@titan/utils": ["packages/shared-utils/src"],
+      "@titan/ui": ["packages/ui/src"],
+      "@titan/design-system": ["packages/design-system/src"],
+      "@titan/event-contracts": ["packages/event-contracts/src"],
+      "@titan/common-security": ["packages/common-security/src"],
+      "@titan/common-ai": ["packages/common-ai/src"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "target"]
+}

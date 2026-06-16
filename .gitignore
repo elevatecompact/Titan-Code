@@ -1,0 +1,48 @@
+node_modules/
+dist/
+.target/
+.next/
+*.log
+.env
+.env.local
+.env.*.local
+*.pem
+.DS_Store
+*.wasm
+.cache/
+turbo-cache/
+coverage/
+.nyc_output/
+
+# Rust
+**/target/
+**/Cargo.lock
+
+# Go
+**/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Tauri
+apps/titan-desktop/src-tauri/target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Build artifacts
+*.d.ts.map
+*.js.map

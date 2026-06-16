@@ -1,0 +1,31 @@
+{
+  "name": "titan-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Titan Code Desktop Application",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-router-dom": "^6.23.0",
+    "zustand": "^4.5.0",
+    "d3": "^7.9.0",
+    "cytoscape": "^3.29.0",
+    "lucide-react": "^0.378.0",
+    "recharts": "^2.12.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@tauri-apps/api": "^2.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0"
+  }
+}

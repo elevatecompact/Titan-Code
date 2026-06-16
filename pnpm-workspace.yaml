@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "services/*"
+  - "ai/*"
+  - "agents/*"
+  - "sdk/*"
+  - "plugins/*"
+  - "tools/*"

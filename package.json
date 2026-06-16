@@ -1,0 +1,27 @@
+{
+  "name": "titan-code",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Software Intelligence Operating System",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "clean": "turbo clean",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "cli": "cd apps/titan-cli && cargo run --",
+    "desktop": "cd apps/titan-desktop && npm run tauri dev"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.1.0"
+}
